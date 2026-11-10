@@ -1,10 +1,11 @@
 /**
  * 课程数据层：类型定义与纯检索函数。
  *
- * 检索逻辑忠实移植自 js/CourseArrangement.js：
+ * 检索逻辑以 js/CourseArrangement.js 为基础；班级匹配改为按拆分后的班级名精确比对，
+ * 修复原实现的子串匹配把普通班与「+智能」双学位合班混在一起的问题。
  * - normalize / splitClasses 与原实现一致；
  * - findCourseCandidates：按「课程编号|课程名称」匹配并去重，标签为 编号-名称；
- * - findClassTimetableCandidates：按拆分后的班级名 + 原始班级串匹配。
+ * - findClassTimetableCandidates：只按拆分后的单个班级名匹配（合班串不整体成班）。
  * 纯函数设计（数据作为参数传入），便于测试与未来接入后端检索接口。
  */
 
@@ -86,7 +87,13 @@ export function findCourseCandidates(courses: CourseRecord[], rawQuery: string):
   return Array.from(grouped.values());
 }
 
-/** 班级检索：拆分班级名 + 原始班级串匹配（对应原 findClassTimetableCandidates） */
+/**
+ * 班级检索：只按拆分后的单个班级名匹配（不再把原始班级串整体作为候选）。
+ *
+ * 原始班级串往往是一组合班名单（如「动科+智能251,园艺+智能251」），
+ * 若把它整体收进候选，用户选中后会把多个班级的课表当成一个「班」调用，
+ * 这正是「智能班」与「动科/园艺+智能」双学位班课表混在一起的来源之一。
+ */
 export function findClassTimetableCandidates(courses: CourseRecord[], rawQuery: string): ClassCandidate[] {
   const query = normalize(rawQuery);
   const classNames = new Set<string>();
@@ -103,13 +110,13 @@ export function findClassTimetableCandidates(courses: CourseRecord[], rawQuery: 
         classNames.add(className);
       }
     });
-
-    if (isRealClassName(raw) && normalize(raw).includes(query)) {
-      classNames.add(raw);
-    }
   });
 
-  return Array.from(classNames).map((className) => ({ className, label: className }));
+  return Array.from(classNames)
+    // 精确命中查询的班级排在最前：输入「智能251」时先给出「智能251」，
+    // 避免第一条就是「动科+智能251」这类双学位合班。
+    .sort((a, b) => Number(normalize(b) === query) - Number(normalize(a) === query))
+    .map((className) => ({ className, label: className }));
 }
 
 /**
@@ -127,12 +134,17 @@ export function coursePoolKey(record: CourseRecord): string {
 }
 
 /**
- * 课程是否属于某个班级（与原站 courseMatchesClass 一致）：
- * 原始班级串包含该班级名，或按分隔符拆分后精确命中。
+ * 课程是否属于某个班级：按分隔符拆分后**精确**比对班级名。
+ *
+ * 这里不能用 `raw.includes(className)`：通知单里存在
+ * 「智能241 / 智能251」与「动科+智能241 / 园艺+智能241 / 水电+智能241」
+ * 这类前缀包含关系，子串匹配会把普通智能班和双学位（联合培养）智能班
+ * 的课表混在一起。原站 courseMatchesClass 的子串分支即此问题的根因。
  */
 export function courseMatchesClassText(classText: unknown, className: string): boolean {
+  const target = className.trim();
+  if (!target) return false;
   const raw = String(classText ?? "").trim();
   if (!raw) return false;
-  if (raw.includes(className)) return true;
-  return splitClasses(raw).includes(className);
+  return splitClasses(raw).includes(target);
 }
