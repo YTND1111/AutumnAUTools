@@ -1,4 +1,4 @@
-const COURSE_DATA_PATH = "./src/py/中国农业大学2026-2027学年秋季学期通知单课表.json";
+const COURSE_DATA_PATH = "./src/py/中国农业大学2026-2027学年春季学期通知单课表.json";
 const WEEK_HEADERS = ["节次", "周一", "周二", "周三", "周四", "周五", "周六", "周日"];
 const DAY_TO_COLUMN = { "一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "日": 7, "天": 7 };
 const COLUMN_TO_DAY = { 1: "周一", 2: "周二", 3: "周三", 4: "周四", 5: "周五", 6: "周六", 7: "周日" };

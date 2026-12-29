@@ -21,7 +21,7 @@ export const APP_VERSION_GPA = "1.3.0";
  * 课程数据 JSON 路径（public/src/py/ 下，与原静态站点保持一致）。
  * 文件名为每学期通知单课表名，学期切换时需与原站同步更新。
  */
-export const COURSE_DATA_PATH = "/src/py/中国农业大学2026-2027学年秋季学期通知单课表.json";
+export const COURSE_DATA_PATH = "/src/py/中国农业大学2026-2027学年春季学期通知单课表.json";
 
 /**
  * 课程数据缓存破坏版本戳（fetch 时以 ?v= 附加）。

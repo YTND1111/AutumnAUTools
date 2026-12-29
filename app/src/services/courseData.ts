@@ -19,7 +19,7 @@ export interface CourseRecord {
   课程编号: string;
   课序号: string;
   课程名称: string;
-  课程英文名称: string;
+  课程英文名称?: string;
   上课班级: string;
   班级人数: string;
   限选人数: string;
@@ -30,6 +30,7 @@ export interface CourseRecord {
   上课周次: string;
   上课时间地点: string;
   上课时间: string;
+  上课地点: string;
   [key: string]: unknown;
 }
 
