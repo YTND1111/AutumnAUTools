@@ -1361,3 +1361,149 @@
     font-size: 12px;
     line-height: 1.6;
 }
+
+/* ========== 考试安排参考（课表网格下方，生成方案后显示） ========== */
+
+.ca-beta-page .exam-panel {
+    margin-top: 14px;
+}
+
+.ca-beta-page .exam-status {
+    margin: 4px 0;
+    line-height: 1.6;
+}
+
+.ca-beta-page .exam-status.is-error {
+    color: #9e1e1e;
+}
+
+.ca-beta-page .exam-disclaimer {
+    margin: 0 0 10px;
+    padding: 7px 10px;
+    border: 1px solid rgba(180, 120, 0, 0.18);
+    border-radius: 8px;
+    background: rgba(255, 193, 7, 0.11);
+    color: #7a520f;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.ca-beta-page .exam-summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px;
+    margin-bottom: 10px;
+    color: #2c624a;
+    font-size: 12.5px;
+}
+
+.ca-beta-page .exam-summary strong {
+    color: #0f7a47;
+    font-size: 14px;
+}
+
+.ca-beta-page .exam-summary-sep {
+    color: #9fb5a9;
+}
+
+.ca-beta-page .exam-empty {
+    line-height: 1.7;
+}
+
+.ca-beta-page .exam-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.ca-beta-page .exam-item {
+    padding: 10px 12px;
+    border: 1px solid rgba(15, 122, 71, 0.2);
+    border-radius: 10px;
+    background: #fbfefc;
+}
+
+.ca-beta-page .exam-course-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 6px 10px;
+}
+
+.ca-beta-page .exam-course-title {
+    color: #114831;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.ca-beta-page .exam-course-meta {
+    color: #7b8d84;
+    font-size: 12px;
+}
+
+.ca-beta-page .exam-slot-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 8px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(15, 122, 71, 0.18);
+}
+
+.ca-beta-page .exam-slot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 10px;
+    color: #214435;
+    font-size: 12.5px;
+    line-height: 1.5;
+}
+
+.ca-beta-page .exam-slot-date {
+    color: #6f8579;
+    font-variant-numeric: tabular-nums;
+}
+
+.ca-beta-page .exam-slot-when {
+    color: #114831;
+    font-weight: 600;
+}
+
+.ca-beta-page .exam-slot-clock {
+    color: #0f7a47;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.ca-beta-page .exam-match-tag {
+    margin-left: auto;
+    padding: 1px 8px;
+    border: 1px solid rgba(180, 120, 0, 0.25);
+    border-radius: 999px;
+    background: #fff8e8;
+    color: #8a5a00;
+    font-size: 11px;
+    white-space: nowrap;
+}
+
+.ca-beta-page .exam-match-tag.is-exact {
+    border-color: #0f7a47;
+    background: #0f7a47;
+    color: #ffffff;
+}
+
+.ca-beta-page .exam-unmatched {
+    margin-top: 12px;
+    padding-top: 9px;
+    border-top: 1px dashed rgba(15, 122, 71, 0.2);
+    color: #7b8d84;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.ca-beta-page .exam-unmatched-label {
+    font-weight: 600;
+}

@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import SearchBar from "../components/SearchBar";
 import CourseCardPool from "../components/CourseCardPool";
 import TimetableGrid from "../components/TimetableGrid";
+import ExamSchedulePanel from "../components/ExamSchedulePanel";
 import PlanGeneratorPanel from "../components/PlanGeneratorPanel";
 import ClassGroupSection from "../components/ClassGroupSection";
 import ExternalLink from "../components/ExternalLink";
@@ -46,6 +47,7 @@ import "./CaBetaPage.css";
  * - 课表网格：6 大节 × 7 天，周次定位持久化；头部右侧提供「导出当前课表」(.txt)；
  *   显示源 = 激活方案课程 + 班级课表调用组的固定占用（未生成方案且无组时走过渡
  *   预览：每张卡片一个教学班、点击块循环切换，会话态）；冲突检测/高亮与原站一致；
+ *   生成方案后网格下方展示当前所选课程的往年考试安排参考（不参与排课计算）；
  * - 右栏：
  *   1. 候选课程卡片池：卡片增删、参与排课开关、教师/校区筛选维度；
  *   2. 「班级课表调用」子功能区：班级检索 → 整班课表作为固定占用
@@ -519,6 +521,9 @@ export default function CaBetaPage() {
                 onTogglePeriod: toggleBlockedPeriod,
               }}
             />
+            {generator.hasGenerated && gridDisplayCourses.length > 0 && (
+              <ExamSchedulePanel courses={gridDisplayCourses} />
+            )}
           </div>
 
           {/* 右栏：候选卡片池 + 班级课表调用 + 方案生成 + 设置说明 */}

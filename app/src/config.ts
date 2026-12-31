@@ -30,6 +30,13 @@ export const COURSE_DATA_PATH = "/src/py/中国农业大学2026-2027学年春季
 export const COURSE_DATA_VERSION = APP_VERSION_CA;
 
 /**
+ * 往年考试安排参考数据（public/data/ 下）。
+ * 由 app/scripts/build-exam-schedule.py 从教务处往年「考场考试安排表」整理而来，
+ * 仅用于在排课表生成后展示「可能的考试时间」，不代表本学期最终安排。
+ */
+export const EXAM_SCHEDULE_PATH = "/data/exam-schedules.json";
+
+/**
  * 站外链接（非同域名外链）清单。
  *
  * 约定：所有指向第三方网站、与本站不同域名的外链集中登记在此，页面用

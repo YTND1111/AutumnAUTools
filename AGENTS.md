@@ -147,6 +147,7 @@ React 迁移后，旧站 `version-*.json` + bump 脚本的版本管理体系**�
   - `usePlanGenerator.ts` 的校区偏好自动重算条件放宽为「有卡片或固定占用」；
   - `components/TimetableGrid.tsx` 的空态提示改为看「网格是否已有课程块」（`hasBlocks`），仅班级课表时不再显示误导性的「先添加卡片」文案，副标题显示「仅班级课表固定占用」。
 - **新增（v2.0.3）：方案生成面板 →「导入到绩点规划 →」**。`PlanGeneratorPanel` 底部的按钮（`canExportToGpa = hasGenerated && gridDisplayCourses.length > 0`）调用 `CaBetaPage.handleExportToGpa`：按 `coursePoolKey` 回查通知单学分 → 按课程编号去重 → 写入 `services/planHandoff.ts` 的 sessionStorage → `navigate("/gpa")`；查不到学分的课程计入 `missing`，在绩点页的状态提示里报数。样式在 `CaBetaPage.css` 的 `.plan-handoff*`。
+- **新增：考试安排参考（课表网格下方）**——生成方案后，`CaBetaPage` 在左侧课表网格下方挂载 `app/src/components/ExamSchedulePanel.tsx`，展示当前网格显示课程（激活方案 + 班级课表固定占用）在往年考试安排中的可能时间。数据由 `app/scripts/build-exam-schedule.py` 从 `work/exam-schedules/` 的往年「考场考试安排表」整理到 `app/public/data/exam-schedules.json`（按「课程编号 + 课序号 + 考试时间」聚合多个考场行）；匹配与排序纯函数在 `app/src/services/examSchedule.ts`（`courseCode + 课序号` 相同标「同课序号」，仅课程编号相同标「同课程其他课序号」，无记录归入「暂无往年考试记录」），加载走 `hooks/useExamSchedule.ts` 按需 fetch。仅作往年参考，不参与排课冲突计算，界面明确提示以学校本学期正式通知为准。
 - 已完成：**交互式新手引导**——`app/src/components/SpotlightGuide.tsx`（portal 渲染：目标四周压暗 + 高亮框 + 底部引导面板，目标区保持可交互）。步骤流程：基础介绍 → 课程检索与卡片定制 → 班级课表调用与定制 → 偏好设置 → 课表导出；**首次访问自动弹出**（`localStorage` 键 `autumn-ca-guide-seen` 记录已看过），「用户设置」卡片提供「查看新手引导」随时重开；每步可点「自动演示」（自动添加示例课程/班级〔示例班级固定为「试验261」〕、示范校区与阻塞时段、真实导出 txt），引导结束时自动撤销全部演示数据，不影响真实排课。引导面板与「查看新手引导」入口旁均带「引导内容由 AI 生成」声明水印。
 - **站外链接入口**：顶栏检索框下方 `.beta-ext-row` 提供「CAU选课助手」外链按钮（`ExternalLink` 渲染，地址常量见 `config.ts` 的 `CAU_COURSE_ASSISTANT_URL`），按钮左侧为常驻外链提醒文案；点击时由全局 `ExternalLinkGuard` 弹出风险提醒（见下文「站外链接与外链风险提醒」）。
 

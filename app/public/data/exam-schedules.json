@@ -1,0 +1,8672 @@
+{
+  "meta": {
+    "referenceTerm": "2025-2026学年春季学期",
+    "sourceFiles": [
+      "25-26春11周考场考试安排表 (4).xls",
+      "25-26春13周考场考试安排表 (5).xls",
+      "25-26春16周考试安排表.xls",
+      "25-26春18周考试安排表.xls"
+    ],
+    "rawRowCount": 774,
+    "offeringCount": 541,
+    "note": "往年考试安排仅供参考，不代表本学期的最终考试时间；请以学校和开课学院的正式通知为准。"
+  },
+  "offerings": [
+    {
+      "courseCode": "13302918",
+      "sequence": "01",
+      "courseName": "植物生物学",
+      "teacher": "陈艳梅",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "13311004",
+      "sequence": "01",
+      "courseName": "会计学原理",
+      "teacher": "范吕,郑忠良",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "13311004",
+      "sequence": "02",
+      "courseName": "会计学原理",
+      "teacher": "郑忠良",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "13311004",
+      "sequence": "03",
+      "courseName": "会计学原理",
+      "teacher": "刘治钦",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "13311004",
+      "sequence": "04",
+      "courseName": "会计学原理",
+      "teacher": "刘治钦",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "13311004",
+      "sequence": "05",
+      "courseName": "会计学原理",
+      "teacher": "张路",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "23310003",
+      "sequence": "01",
+      "courseName": "物理化学（下）",
+      "teacher": "赵晓东",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "23310003",
+      "sequence": "02",
+      "courseName": "物理化学（下）",
+      "teacher": "赵晓东",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "33301017",
+      "sequence": "01",
+      "courseName": "种子检验学",
+      "teacher": "李莉",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "33302013",
+      "sequence": "01",
+      "courseName": "实用生物统计（双语）",
+      "teacher": "史文聿",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "33310006",
+      "sequence": "01",
+      "courseName": "表面及胶体化学",
+      "teacher": "杜凤沛",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "33310006",
+      "sequence": "74",
+      "courseName": "表面及胶体化学",
+      "teacher": "杜凤沛",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "34304049",
+      "sequence": "01",
+      "courseName": "智能养殖技术与应用",
+      "teacher": "朱峰,李建功",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期6第5,6节"
+    },
+    {
+      "courseCode": "23306004",
+      "sequence": "01",
+      "courseName": "食品化学",
+      "teacher": "王军",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23306004",
+      "sequence": "02",
+      "courseName": "食品化学",
+      "teacher": "范志红,李媛,杨栋,臧佳辰",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23306004",
+      "sequence": "03",
+      "courseName": "食品化学",
+      "teacher": "赵广华,梅晓宏",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23306004",
+      "sequence": "04",
+      "courseName": "食品化学",
+      "teacher": "吴广枫,贾鑫,杨栋,程楠",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23310013",
+      "sequence": "01",
+      "courseName": "概率论",
+      "teacher": "王齐",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23312938",
+      "sequence": "01",
+      "courseName": "社会保障",
+      "teacher": "张栋",
+      "campus": "东校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "33304912",
+      "sequence": "01",
+      "courseName": "家畜环境卫生学",
+      "teacher": "陈昭辉,吴中红,王美芝,李建功,吴英杰,郭瑶",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "33324903",
+      "sequence": "01",
+      "courseName": "草地资源学",
+      "teacher": "戎郁萍,刘雷震",
+      "campus": "西校区",
+      "examDate": "2026-05-23",
+      "examWeek": 11,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期6第7,8节"
+    },
+    {
+      "courseCode": "23306019",
+      "sequence": "02",
+      "courseName": "食品营养学",
+      "teacher": "范志红,郭晓晖",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "23306019",
+      "sequence": "03",
+      "courseName": "食品营养学",
+      "teacher": "车会莲,尹淑涛,刘锦芳",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "23306019",
+      "sequence": "04",
+      "courseName": "食品营养学",
+      "teacher": "王晓玉,于可济",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "23306019",
+      "sequence": "05",
+      "courseName": "食品营养学",
+      "teacher": "仝涛,张雅丽",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "23310005",
+      "sequence": "01",
+      "courseName": "化学信息学",
+      "teacher": "董燕红,杨新玲",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "33301909",
+      "sequence": "01",
+      "courseName": "种子生产学",
+      "teacher": "杜雪梅,顾日良,王建华",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "33310927",
+      "sequence": "01",
+      "courseName": "植保机械与施药技术",
+      "teacher": "何雄奎",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "33311020",
+      "sequence": "01",
+      "courseName": "企业财税会计",
+      "teacher": "范吕",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200018",
+      "sequence": "01",
+      "courseName": "基础化学",
+      "teacher": "熊艳梅",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200018",
+      "sequence": "02",
+      "courseName": "基础化学",
+      "teacher": "彭庆蓉",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第11周星期日第5,6节"
+    },
+    {
+      "courseCode": "25305005",
+      "sequence": "01",
+      "courseName": "动物解剖学大实验",
+      "teacher": "陈耀星,余芳,刘天亚",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "25305005",
+      "sequence": "02",
+      "courseName": "动物解剖学大实验",
+      "teacher": "匡宇,余芳",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "25305005",
+      "sequence": "03",
+      "courseName": "动物解剖学大实验",
+      "teacher": "常建宇,余芳",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "25305005",
+      "sequence": "04",
+      "courseName": "动物解剖学大实验",
+      "teacher": "董玉兰,余芳,刘天亚",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "25305005",
+      "sequence": "05",
+      "courseName": "动物解剖学大实验",
+      "teacher": "曹静,余芳,刘天亚",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "33303933",
+      "sequence": "01",
+      "courseName": "生物多样性理论与实践",
+      "teacher": "李隆,张炜平,于瑞鹏",
+      "campus": "西校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "33306934",
+      "sequence": "01",
+      "courseName": "食品安全风险分析",
+      "teacher": "黄昆仑,程楠,吴广枫,梅晓宏,仝涛",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200038",
+      "sequence": "01",
+      "courseName": "经济学原理",
+      "teacher": "王迪",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200038",
+      "sequence": "02",
+      "courseName": "经济学原理",
+      "teacher": "林海",
+      "campus": "东校区",
+      "examDate": "2026-05-24",
+      "examWeek": 11,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第11周星期日第7,8节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "02",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘东昇",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "03",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘思阳",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "04",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张亚东",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "05",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张玲玲",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "06",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "宗成峰,宋则宸",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "08",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘东昇",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "09",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘武根",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "10",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "周东娜",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "12",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "夏敬芝",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "14",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张晓群",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "19",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张晓群",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "20",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张晓群",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "21",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "宗成峰,宋则宸",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "22",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "赵卫涛",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "23",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张晓群",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "24",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "夏敬芝",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "25",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张玲玲",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "28",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "赵卫涛",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "29",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "周东娜",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "30",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "陈东琼",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "31",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘思阳",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "35",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张亚东",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "43",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张亚东",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "44",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张亚东",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "45",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "周东娜",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "47",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "范鹏",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "49",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "张玲玲",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "59",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "赵卫涛",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "72",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "范鹏",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "75",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘思阳",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "76",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "刘武根",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "77",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "宋则宸",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "78",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "宋则宸",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "79",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "宋则宸",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "81",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "陈东琼",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "52313018",
+      "sequence": "82",
+      "courseName": "毛泽东思想和中国特色社会主义理论体系概论",
+      "teacher": "李茜,陈东琼",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期6第3,4节"
+    },
+    {
+      "courseCode": "33301004",
+      "sequence": "01",
+      "courseName": "作物育种学",
+      "teacher": "尤明山,张玉峰,邢界文",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "33301004",
+      "sequence": "02",
+      "courseName": "作物育种学",
+      "teacher": "倪中福,李保云,马骏,柴岭岭",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "33301004",
+      "sequence": "03",
+      "courseName": "作物育种学",
+      "teacher": "姚颖垠,杜金昆,辛明明,宗媛",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "33301025",
+      "sequence": "04",
+      "courseName": "作物育种学",
+      "teacher": "刘杰,邢界文",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "33302909",
+      "sequence": "01",
+      "courseName": "生物信息学",
+      "teacher": "胡永飞,封雨晴,邢凯,徐松松",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "01",
+      "courseName": "马克思主义基本原理",
+      "teacher": "董济杰,张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "04",
+      "courseName": "马克思主义基本原理",
+      "teacher": "刘巍",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "07",
+      "courseName": "马克思主义基本原理",
+      "teacher": "孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "08",
+      "courseName": "马克思主义基本原理",
+      "teacher": "董济杰",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "09",
+      "courseName": "马克思主义基本原理",
+      "teacher": "王垠丹",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "10",
+      "courseName": "马克思主义基本原理",
+      "teacher": "刘巍",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "11",
+      "courseName": "马克思主义基本原理",
+      "teacher": "刘彬",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "13",
+      "courseName": "马克思主义基本原理",
+      "teacher": "王垠丹",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "14",
+      "courseName": "马克思主义基本原理",
+      "teacher": "王垠丹",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "17",
+      "courseName": "马克思主义基本原理",
+      "teacher": "孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "19",
+      "courseName": "马克思主义基本原理",
+      "teacher": "董济杰",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "21",
+      "courseName": "马克思主义基本原理",
+      "teacher": "刘彬",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "23",
+      "courseName": "马克思主义基本原理",
+      "teacher": "董济杰",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "24",
+      "courseName": "马克思主义基本原理",
+      "teacher": "吕文林",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "26",
+      "courseName": "马克思主义基本原理",
+      "teacher": "吕文林",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "29",
+      "courseName": "马克思主义基本原理",
+      "teacher": "刘彬",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "30",
+      "courseName": "马克思主义基本原理",
+      "teacher": "王琳",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "32",
+      "courseName": "马克思主义基本原理",
+      "teacher": "孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "35",
+      "courseName": "马克思主义基本原理",
+      "teacher": "吕文林",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "39",
+      "courseName": "马克思主义基本原理",
+      "teacher": "王琳",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "40",
+      "courseName": "马克思主义基本原理",
+      "teacher": "董济杰",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "64",
+      "courseName": "马克思主义基本原理",
+      "teacher": "吕文林",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "65",
+      "courseName": "马克思主义基本原理",
+      "teacher": "吕文林",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期6第5,6节"
+    },
+    {
+      "courseCode": "33312941",
+      "sequence": "01",
+      "courseName": "社会政策分析与评估",
+      "teacher": "常多粉",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "33321007",
+      "sequence": "01",
+      "courseName": "不动产估价",
+      "teacher": "王健",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "33321957",
+      "sequence": "01",
+      "courseName": "资源环境信息技术",
+      "teacher": "刘忠,段增强",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "34308948",
+      "sequence": "02",
+      "courseName": "人工智能导论",
+      "teacher": "彭万里",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "34308948",
+      "sequence": "03",
+      "courseName": "人工智能导论",
+      "teacher": "彭万里",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "02",
+      "courseName": "马克思主义基本原理",
+      "teacher": "徐昕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "05",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张晖,袁富民",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "12",
+      "courseName": "马克思主义基本原理",
+      "teacher": "郗希",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "16",
+      "courseName": "马克思主义基本原理",
+      "teacher": "郗希",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "18",
+      "courseName": "马克思主义基本原理",
+      "teacher": "袁富民,项荣建",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "27",
+      "courseName": "马克思主义基本原理",
+      "teacher": "徐昕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "28",
+      "courseName": "马克思主义基本原理",
+      "teacher": "郗希",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "33",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "34",
+      "courseName": "马克思主义基本原理",
+      "teacher": "袁富民,史志乐",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "37",
+      "courseName": "马克思主义基本原理",
+      "teacher": "项荣建,张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "38",
+      "courseName": "马克思主义基本原理",
+      "teacher": "项荣建",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "41",
+      "courseName": "马克思主义基本原理",
+      "teacher": "项荣建,董济杰,孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "47",
+      "courseName": "马克思主义基本原理",
+      "teacher": "项荣建,孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "50",
+      "courseName": "马克思主义基本原理",
+      "teacher": "徐昕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "51",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "54",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "55",
+      "courseName": "马克思主义基本原理",
+      "teacher": "项荣建,董济杰",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "57",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "58",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "59",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张晖,袁富民",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "60",
+      "courseName": "马克思主义基本原理",
+      "teacher": "张南燕",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "61",
+      "courseName": "马克思主义基本原理",
+      "teacher": "袁富民,孙碧云",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "62",
+      "courseName": "马克思主义基本原理",
+      "teacher": "袁富民,王垠丹",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "52313001",
+      "sequence": "63",
+      "courseName": "马克思主义基本原理",
+      "teacher": "袁富民,史志乐,王垠丹",
+      "campus": "东校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期6第7,8节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "01",
+      "courseName": "农业生态学",
+      "teacher": "隋鹏",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "02",
+      "courseName": "农业生态学",
+      "teacher": "曾昭海",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "03",
+      "courseName": "农业生态学",
+      "teacher": "陈源泉",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "04",
+      "courseName": "农业生态学",
+      "teacher": "刘瑾",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "05",
+      "courseName": "农业生态学",
+      "teacher": "雷永登",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23301002",
+      "sequence": "06",
+      "courseName": "农业生态学",
+      "teacher": "陈阜,臧华栋,杨亚东",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23304003",
+      "sequence": "01",
+      "courseName": "草坪管理学",
+      "teacher": "孙彦,胡倩楠,李茂娜,赵灿",
+      "campus": "西校区",
+      "examDate": "2026-06-06",
+      "examWeek": 13,
+      "examWeekday": 6,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期6第9,10节"
+    },
+    {
+      "courseCode": "23305031",
+      "sequence": "01",
+      "courseName": "动物生理学及实验",
+      "teacher": "唐军,曹静,白汝岚",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "23308942",
+      "sequence": "01",
+      "courseName": "模拟电子技术",
+      "teacher": "徐云",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "23308942",
+      "sequence": "02",
+      "courseName": "模拟电子技术",
+      "teacher": "张淼",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "23308942",
+      "sequence": "03",
+      "courseName": "模拟电子技术",
+      "teacher": "王远",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "23308942",
+      "sequence": "04",
+      "courseName": "模拟电子技术",
+      "teacher": "徐云",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "33307970",
+      "sequence": "01",
+      "courseName": "嵌入式技术应用",
+      "teacher": "刘星星",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "33309034",
+      "sequence": "01",
+      "courseName": "水电站",
+      "teacher": "李芳芳,袁林娟",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "01",
+      "courseName": "微积分II",
+      "teacher": "路静",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "02",
+      "courseName": "微积分II",
+      "teacher": "王齐",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "03",
+      "courseName": "微积分II",
+      "teacher": "王涵",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "05",
+      "courseName": "微积分II",
+      "teacher": "李国辉",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "07",
+      "courseName": "微积分II",
+      "teacher": "孟繁飞",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "08",
+      "courseName": "微积分II",
+      "teacher": "王涵",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "09",
+      "courseName": "微积分II",
+      "teacher": "李国辉",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "12",
+      "courseName": "微积分II",
+      "teacher": "姚玉芹",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200022",
+      "sequence": "13",
+      "courseName": "微积分II",
+      "teacher": "侯茹,石磐",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200057",
+      "sequence": "01",
+      "courseName": "生态学概论",
+      "teacher": "王冲,赵磊,刘萌丽,曹佳,王庆刚",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200057",
+      "sequence": "02",
+      "courseName": "生态学概论",
+      "teacher": "赵磊,王冲,王庆刚,刘萌丽,曹佳",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200057",
+      "sequence": "03",
+      "courseName": "生态学概论",
+      "teacher": "王冲,曹佳,赵磊,刘萌丽,王庆刚",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200057",
+      "sequence": "04",
+      "courseName": "生态学概论",
+      "teacher": "王冲,刘萌丽,赵磊,曹佳,王庆刚",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第13周星期日第3,4节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "01",
+      "courseName": "控制工程基础",
+      "teacher": "毛旭",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "02",
+      "courseName": "控制工程基础",
+      "teacher": "张小栓,张一丁",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "03",
+      "courseName": "控制工程基础",
+      "teacher": "陈建",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "04",
+      "courseName": "控制工程基础",
+      "teacher": "王子蒙",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "05",
+      "courseName": "控制工程基础",
+      "teacher": "陈建,杨圣慧",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "06",
+      "courseName": "控制工程基础",
+      "teacher": "吕昊暾",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307004",
+      "sequence": "07",
+      "courseName": "控制工程基础",
+      "teacher": "胡标",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33309025",
+      "sequence": "01",
+      "courseName": "设施农业工程工艺",
+      "teacher": "王朝元",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "33321002",
+      "sequence": "01",
+      "courseName": "土地利用系统分析与建模",
+      "teacher": "孙丹峰,袁承程,陈永,高秉博,张雪靓",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200003",
+      "sequence": "01",
+      "courseName": "机械工程基础",
+      "teacher": "娄秀华,王伟",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200003",
+      "sequence": "02",
+      "courseName": "机械工程基础",
+      "teacher": "娄秀华,王伟",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200009",
+      "sequence": "01",
+      "courseName": "大学物理A（上）",
+      "teacher": "王学进",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200009",
+      "sequence": "02",
+      "courseName": "大学物理A（上）",
+      "teacher": "高子岩",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200054",
+      "sequence": "01",
+      "courseName": "气象学与气候学",
+      "teacher": "赵锦,姜会飞,刘志娟",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200054",
+      "sequence": "02",
+      "courseName": "气象学与气候学",
+      "teacher": "何奇瑾,王靖,游超",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200054",
+      "sequence": "03",
+      "courseName": "气象学与气候学",
+      "teacher": "赵锦,姜会飞,刘志娟",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200054",
+      "sequence": "04",
+      "courseName": "气象学与气候学",
+      "teacher": "梁驹,胡琦,潘学标",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第13周星期日第5,6节"
+    },
+    {
+      "courseCode": "23312013",
+      "sequence": "01",
+      "courseName": "现当代社会学理论",
+      "teacher": "沈垚",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307011",
+      "sequence": "01",
+      "courseName": "汽车理论",
+      "teacher": "黄韶炯",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307011",
+      "sequence": "02",
+      "courseName": "汽车理论",
+      "teacher": "朱忠祥",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307986",
+      "sequence": "01",
+      "courseName": "液压与气压传动",
+      "teacher": "宋正河",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307986",
+      "sequence": "02",
+      "courseName": "液压与气压传动",
+      "teacher": "谢斌",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307986",
+      "sequence": "03",
+      "courseName": "液压与气压传动",
+      "teacher": "马少春",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33307986",
+      "sequence": "05",
+      "courseName": "液压与气压传动",
+      "teacher": "杜岳峰",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33308916",
+      "sequence": "01",
+      "courseName": "电力系统稳态分析",
+      "teacher": "张璐,王越",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33308972",
+      "sequence": "01",
+      "courseName": "模式识别",
+      "teacher": "文娟",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33309950",
+      "sequence": "01",
+      "courseName": "水泵与水泵站",
+      "teacher": "姚志峰,王超越",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33317929",
+      "sequence": "01",
+      "courseName": "园艺商品学",
+      "teacher": "李天红,程玉琴",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33317929",
+      "sequence": "02",
+      "courseName": "园艺商品学",
+      "teacher": "马会勤,马超",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "33321949",
+      "sequence": "01",
+      "courseName": "卫星导航定位技术应用",
+      "teacher": "李俐",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "01",
+      "courseName": "生物统计学",
+      "teacher": "王雅春",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "02",
+      "courseName": "生物统计学",
+      "teacher": "刘剑锋,周磊,邢凯",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "03",
+      "courseName": "生物统计学",
+      "teacher": "朱本忠,朱鸿亮",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "04",
+      "courseName": "生物统计学",
+      "teacher": "朱本忠,朱鸿亮",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "05",
+      "courseName": "生物统计学",
+      "teacher": "刘军,郭慧媛",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "06",
+      "courseName": "生物统计学",
+      "teacher": "薛勇,张拓",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "07",
+      "courseName": "生物统计学",
+      "teacher": "刘军,郭慧媛",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "08",
+      "courseName": "生物统计学",
+      "teacher": "贾鑫,唐宁",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "09",
+      "courseName": "生物统计学",
+      "teacher": "唐宁,贾鑫",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100002",
+      "sequence": "10",
+      "courseName": "生物统计学",
+      "teacher": "薛勇,张拓",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200050",
+      "sequence": "02",
+      "courseName": "环境工程原理",
+      "teacher": "罗文海,乔玮,李国学,袁京,宫小燕,李扬阳,李煜",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200050",
+      "sequence": "04",
+      "courseName": "环境工程原理",
+      "teacher": "罗文海,李国学,乔玮,袁京,宫小燕,李扬阳,李煜",
+      "campus": "西校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第13周星期日第7,8节"
+    },
+    {
+      "courseCode": "13302001",
+      "sequence": "01",
+      "courseName": "植物学B",
+      "teacher": "李长江",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "13302920",
+      "sequence": "01",
+      "courseName": "植物学B",
+      "teacher": "孟雷",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "13302920",
+      "sequence": "03",
+      "courseName": "植物学B",
+      "teacher": "李长江",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "13302920",
+      "sequence": "04",
+      "courseName": "植物学B",
+      "teacher": "刘朝辉",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "23309011",
+      "sequence": "01",
+      "courseName": "工程材料A",
+      "teacher": "吴昇珅",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "33306939",
+      "sequence": "01",
+      "courseName": "食品工厂设计与设备",
+      "teacher": "刘毅,张洪超,彭星云",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "33306939",
+      "sequence": "02",
+      "courseName": "食品工厂设计与设备",
+      "teacher": "张洪超,刘毅,彭星云",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "33306939",
+      "sequence": "03",
+      "courseName": "食品工厂设计与设备",
+      "teacher": "彭星云,刘毅,张洪超",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "60200048",
+      "sequence": "01",
+      "courseName": "空间信息技术",
+      "teacher": "杨建宇,苏伟,李俐,刘哲,赵圆圆",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "60200051",
+      "sequence": "01",
+      "courseName": "环境评价与管理",
+      "teacher": "孟凡乔,常瑞雪,宫小燕,刘蕊",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "60200051",
+      "sequence": "02",
+      "courseName": "环境评价与管理",
+      "teacher": "孟凡乔,宫小燕,常瑞雪,刘蕊",
+      "campus": "东校区",
+      "examDate": "2026-06-07",
+      "examWeek": 13,
+      "examWeekday": 7,
+      "examPeriods": [
+        9,
+        10
+      ],
+      "examTimeRange": "19:00-20:40",
+      "examText": "第13周星期日第9,10节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "01",
+      "courseName": "线性代数",
+      "teacher": "李岩",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "02",
+      "courseName": "线性代数",
+      "teacher": "金春银",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "03",
+      "courseName": "线性代数",
+      "teacher": "钟萍",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "04",
+      "courseName": "线性代数",
+      "teacher": "郎红蕾",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "05",
+      "courseName": "线性代数",
+      "teacher": "钟萍",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "07",
+      "courseName": "线性代数",
+      "teacher": "经玲",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "08",
+      "courseName": "线性代数",
+      "teacher": "杨建平",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "10",
+      "courseName": "线性代数",
+      "teacher": "杨建平",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "11",
+      "courseName": "线性代数",
+      "teacher": "申振才",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200028",
+      "sequence": "12",
+      "courseName": "线性代数",
+      "teacher": "王燕飞",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第16周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "01",
+      "courseName": "概率论与数理统计",
+      "teacher": "田英",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "02",
+      "courseName": "概率论与数理统计",
+      "teacher": "李秋月",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "03",
+      "courseName": "概率论与数理统计",
+      "teacher": "王燕飞",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "04",
+      "courseName": "概率论与数理统计",
+      "teacher": "王燕飞",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "05",
+      "courseName": "概率论与数理统计",
+      "teacher": "马晓栋",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "06",
+      "courseName": "概率论与数理统计",
+      "teacher": "庞慧慧",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "09",
+      "courseName": "概率论与数理统计",
+      "teacher": "庞慧慧",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "10",
+      "courseName": "概率论与数理统计",
+      "teacher": "刘旭华",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "11",
+      "courseName": "概率论与数理统计",
+      "teacher": "马晓栋",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "12",
+      "courseName": "概率论与数理统计",
+      "teacher": "田英",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "19",
+      "courseName": "概率论与数理统计",
+      "teacher": "刘旭华",
+      "campus": "西校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200017",
+      "sequence": "21",
+      "courseName": "概率论与数理统计",
+      "teacher": "裴姗",
+      "campus": "东校区",
+      "examDate": "2026-06-27",
+      "examWeek": 16,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第16周星期6第5,6节"
+    },
+    {
+      "courseCode": "23302002",
+      "sequence": "01",
+      "courseName": "植物生理学B",
+      "teacher": "张学琴,吴晓岚",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "23302002",
+      "sequence": "02",
+      "courseName": "植物生理学B",
+      "teacher": "周文焜,丁杨林",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "23302917",
+      "sequence": "01",
+      "courseName": "植物生理学B",
+      "teacher": "陈益芳",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "23302917",
+      "sequence": "02",
+      "courseName": "植物生理学B",
+      "teacher": "吴晓岚",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "23302917",
+      "sequence": "03",
+      "courseName": "植物生理学B",
+      "teacher": "张晓燕",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "01",
+      "courseName": "多元微积分",
+      "teacher": "郭敏英",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "02",
+      "courseName": "多元微积分",
+      "teacher": "杨正洪",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "03",
+      "courseName": "多元微积分",
+      "teacher": "杨正洪",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "04",
+      "courseName": "多元微积分",
+      "teacher": "路静",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "05",
+      "courseName": "多元微积分",
+      "teacher": "张雪",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "06",
+      "courseName": "多元微积分",
+      "teacher": "孟繁飞",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "07",
+      "courseName": "多元微积分",
+      "teacher": "邹辉",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "08",
+      "courseName": "多元微积分",
+      "teacher": "吕同玲",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "09",
+      "courseName": "多元微积分",
+      "teacher": "黄娜",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "10",
+      "courseName": "多元微积分",
+      "teacher": "谭俊艳",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "11",
+      "courseName": "多元微积分",
+      "teacher": "侯松波",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "12",
+      "courseName": "多元微积分",
+      "teacher": "周睿智",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "13",
+      "courseName": "多元微积分",
+      "teacher": "王超",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "14",
+      "courseName": "多元微积分",
+      "teacher": "徐义田",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "15",
+      "courseName": "多元微积分",
+      "teacher": "李秋月",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "16",
+      "courseName": "多元微积分",
+      "teacher": "李今明",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "24",
+      "courseName": "多元微积分",
+      "teacher": "王新平",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "60200015",
+      "sequence": "25",
+      "courseName": "多元微积分",
+      "teacher": "石媛昌",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期6第3,4节"
+    },
+    {
+      "courseCode": "13302006",
+      "sequence": "01",
+      "courseName": "普通生物学",
+      "teacher": "康友敏,王良省",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23302006",
+      "sequence": "01",
+      "courseName": "遗传学B",
+      "teacher": "于舒洋,郭岩",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23302014",
+      "sequence": "01",
+      "courseName": "遗传学（双语）",
+      "teacher": "郭岩,于舒洋",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "01",
+      "courseName": "工程力学（A）下",
+      "teacher": "高阳",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "02",
+      "courseName": "工程力学（A）下",
+      "teacher": "张钧铎",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "03",
+      "courseName": "工程力学（A）下",
+      "teacher": "赵倩",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "04",
+      "courseName": "工程力学（A）下",
+      "teacher": "林文惠",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "05",
+      "courseName": "工程力学（A）下",
+      "teacher": "李居曜",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23307012",
+      "sequence": "07",
+      "courseName": "工程力学（A）下",
+      "teacher": "张琳楠",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "33301912",
+      "sequence": "01",
+      "courseName": "作物栽培学B",
+      "teacher": "田晓莉,张英华,黄收兵,张钰石",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "33306013",
+      "sequence": "01",
+      "courseName": "食品毒理学",
+      "teacher": "车会莲,贺晓云,薛勇,朱毅,郭晓晖",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "33306013",
+      "sequence": "02",
+      "courseName": "食品毒理学",
+      "teacher": "车会莲,贺晓云,薛勇,朱毅,郭晓晖",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "33308937",
+      "sequence": "01",
+      "courseName": "继电保护原理",
+      "teacher": "王江波",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "43305048",
+      "sequence": "01",
+      "courseName": "动物检疫学及实验",
+      "teacher": "张永宁,彭辰,王娟娟",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200052",
+      "sequence": "01",
+      "courseName": "环境污染控制与修复",
+      "teacher": "万亚男,周云桥,王家骐",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "60200052",
+      "sequence": "02",
+      "courseName": "环境污染控制与修复",
+      "teacher": "赵新,李思,陈清",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期6第5,6节"
+    },
+    {
+      "courseCode": "23311024",
+      "sequence": "01",
+      "courseName": "国际贸易实务",
+      "teacher": "李建文",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "01",
+      "courseName": "食品微生物学",
+      "teacher": "陈晶瑜,饶雷,韩冬",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "02",
+      "courseName": "食品微生物学",
+      "teacher": "李平兰,赵亮",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "03",
+      "courseName": "食品微生物学",
+      "teacher": "梁志宏,薛岩松,郑浩",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "04",
+      "courseName": "食品微生物学",
+      "teacher": "赵亮,李平兰",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "05",
+      "courseName": "食品微生物学",
+      "teacher": "郑浩,薛岩松,梁志宏",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "06",
+      "courseName": "食品微生物学",
+      "teacher": "翟征远,郝彦玲",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33306029",
+      "sequence": "07",
+      "courseName": "食品微生物学",
+      "teacher": "陈晶瑜,饶雷,韩冬",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33307027",
+      "sequence": "01",
+      "courseName": "农业机械与设备B",
+      "teacher": "黄光群,李淑艳,杨德勇",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33307032",
+      "sequence": "01",
+      "courseName": "农业机械与设备A",
+      "teacher": "李永磊",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33307965",
+      "sequence": "01",
+      "courseName": "汽车电子控制技术",
+      "teacher": "迟瑞娟",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33307965",
+      "sequence": "02",
+      "courseName": "汽车电子控制技术",
+      "teacher": "翟志强",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "33307965",
+      "sequence": "03",
+      "courseName": "汽车电子控制技术",
+      "teacher": "谢斌",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "01",
+      "courseName": "遗传学",
+      "teacher": "李景睿",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "02",
+      "courseName": "遗传学",
+      "teacher": "邓学梅,张浩,王勤",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "03",
+      "courseName": "遗传学",
+      "teacher": "邓学梅,张博,王建魁",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "04",
+      "courseName": "遗传学",
+      "teacher": "李金杰",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "05",
+      "courseName": "遗传学",
+      "teacher": "张欢",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "07",
+      "courseName": "遗传学",
+      "teacher": "孙红荧",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "08",
+      "courseName": "遗传学",
+      "teacher": "方美英,连玲,于坤",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "09",
+      "courseName": "遗传学",
+      "teacher": "刘庆昌",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "10",
+      "courseName": "遗传学",
+      "teacher": "刘凤霞",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "11",
+      "courseName": "遗传学",
+      "teacher": "张欢",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "12",
+      "courseName": "遗传学",
+      "teacher": "张坤",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "13",
+      "courseName": "遗传学",
+      "teacher": "张战营",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "14",
+      "courseName": "遗传学",
+      "teacher": "鄂立柱",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "15",
+      "courseName": "遗传学",
+      "teacher": "宋伟彬",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "16",
+      "courseName": "遗传学",
+      "teacher": "方美英,连玲",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100005",
+      "sequence": "17",
+      "courseName": "遗传学",
+      "teacher": "杜旭光",
+      "campus": "西校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "01",
+      "courseName": "电路与电子技术基础",
+      "teacher": "杨卫中",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "02",
+      "courseName": "电路与电子技术基础",
+      "teacher": "徐云",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "03",
+      "courseName": "电路与电子技术基础",
+      "teacher": "冯磊",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "04",
+      "courseName": "电路与电子技术基础",
+      "teacher": "王蕾,李碧月",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "05",
+      "courseName": "电路与电子技术基础",
+      "teacher": "唐巍,梁明新",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "60100008",
+      "sequence": "06",
+      "courseName": "电路与电子技术基础",
+      "teacher": "杨卫中",
+      "campus": "东校区",
+      "examDate": "2026-07-04",
+      "examWeek": 17,
+      "examWeekday": 6,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期6第7,8节"
+    },
+    {
+      "courseCode": "23307919",
+      "sequence": "02",
+      "courseName": "工程材料与成形技术",
+      "teacher": "才胜,周敏",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "23307919",
+      "sequence": "08",
+      "courseName": "工程材料与成形技术",
+      "teacher": "冯飞",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "23307919",
+      "sequence": "09",
+      "courseName": "工程材料与成形技术",
+      "teacher": "周敏",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "23307919",
+      "sequence": "10",
+      "courseName": "工程材料与成形技术",
+      "teacher": "简建明",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "01",
+      "courseName": "现代生物技术概论",
+      "teacher": "宋佰芬,王晓佳,陈东钦",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "02",
+      "courseName": "现代生物技术概论",
+      "teacher": "赖道万",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "03",
+      "courseName": "现代生物技术概论",
+      "teacher": "王胜男",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "04",
+      "courseName": "现代生物技术概论",
+      "teacher": "翟红",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "05",
+      "courseName": "现代生物技术概论",
+      "teacher": "何绍贞",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "06",
+      "courseName": "现代生物技术概论",
+      "teacher": "宋任涛,马泽阳",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "07",
+      "courseName": "现代生物技术概论",
+      "teacher": "周立刚",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "08",
+      "courseName": "现代生物技术概论",
+      "teacher": "崔福浩",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "09",
+      "courseName": "现代生物技术概论",
+      "teacher": "汪激扬",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "10",
+      "courseName": "现代生物技术概论",
+      "teacher": "郭仰东,张娜",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "11",
+      "courseName": "现代生物技术概论",
+      "teacher": "孔瑾",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "12",
+      "courseName": "现代生物技术概论",
+      "teacher": "张蕊,徐光远",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60100004",
+      "sequence": "13",
+      "courseName": "现代生物技术概论",
+      "teacher": "高少培",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200021",
+      "sequence": "01",
+      "courseName": "理论力学",
+      "teacher": "王永岗",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200053",
+      "sequence": "03",
+      "courseName": "农业绿色发展",
+      "teacher": "张福锁,朱齐超,侯勇",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200053",
+      "sequence": "05",
+      "courseName": "农业绿色发展",
+      "teacher": "张福锁,朱齐超,焦小强",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "60200053",
+      "sequence": "07",
+      "courseName": "农业绿色发展",
+      "teacher": "张福锁,朱齐超,焦小强",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第17周星期日第3,4节"
+    },
+    {
+      "courseCode": "23301005",
+      "sequence": "01",
+      "courseName": "分子生物学（双语）",
+      "teacher": "毕国志",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "23301005",
+      "sequence": "04",
+      "courseName": "分子生物学（双语）",
+      "teacher": "何群,马亮",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "23309912",
+      "sequence": "01",
+      "courseName": "工程地质与水文地质",
+      "teacher": "陈曦",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "01",
+      "courseName": "智能传感与信号处理",
+      "teacher": "王新",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "02",
+      "courseName": "智能传感与信号处理",
+      "teacher": "王想",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "03",
+      "courseName": "智能传感与信号处理",
+      "teacher": "冯欢欢",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "05",
+      "courseName": "智能传感与信号处理",
+      "teacher": "聂森",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "06",
+      "courseName": "智能传感与信号处理",
+      "teacher": "李世雄",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "07",
+      "courseName": "智能传感与信号处理",
+      "teacher": "毛旭,杨圣慧",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "08",
+      "courseName": "智能传感与信号处理",
+      "teacher": "张梦杰",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "09",
+      "courseName": "智能传感与信号处理",
+      "teacher": "李建平",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33307991",
+      "sequence": "10",
+      "courseName": "智能传感与信号处理",
+      "teacher": "张小栓,马帅",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33317009",
+      "sequence": "01",
+      "courseName": "园林工程",
+      "teacher": "刘剑,秦柯",
+      "campus": "西校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "01",
+      "courseName": "有机化学B",
+      "teacher": "肖玉梅",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "02",
+      "courseName": "有机化学B",
+      "teacher": "张云飞",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "03",
+      "courseName": "有机化学B",
+      "teacher": "张成",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "04",
+      "courseName": "有机化学B",
+      "teacher": "张成",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "06",
+      "courseName": "有机化学B",
+      "teacher": "马晓东",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "07",
+      "courseName": "有机化学B",
+      "teacher": "张云飞",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "08",
+      "courseName": "有机化学B",
+      "teacher": "肖玉梅",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "09",
+      "courseName": "有机化学B",
+      "teacher": "傅滨",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "10",
+      "courseName": "有机化学B",
+      "teacher": "马永强",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "60200031",
+      "sequence": "15",
+      "courseName": "有机化学B",
+      "teacher": "周磊杰",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第17周星期日第5,6节"
+    },
+    {
+      "courseCode": "33306017",
+      "sequence": "01",
+      "courseName": "应用营养学",
+      "teacher": "范志红,郭晓晖,王晓玉",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "01",
+      "courseName": "宏观经济学",
+      "teacher": "刘宏曼",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "02",
+      "courseName": "宏观经济学",
+      "teacher": "刘拥军",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "03",
+      "courseName": "宏观经济学",
+      "teacher": "张春晖,刘维刚",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "04",
+      "courseName": "宏观经济学",
+      "teacher": "张伟",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "05",
+      "courseName": "宏观经济学",
+      "teacher": "张春晖,李宁静",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "06",
+      "courseName": "宏观经济学",
+      "teacher": "王文信",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "07",
+      "courseName": "宏观经济学",
+      "teacher": "刘玉梅",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "08",
+      "courseName": "宏观经济学",
+      "teacher": "田国强",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "09",
+      "courseName": "宏观经济学",
+      "teacher": "张伟",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "10",
+      "courseName": "宏观经济学",
+      "teacher": "武拉平",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60100011",
+      "sequence": "13",
+      "courseName": "宏观经济学",
+      "teacher": "宋珠珠",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200030",
+      "sequence": "01",
+      "courseName": "有机化学A",
+      "teacher": "侯士聪",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200030",
+      "sequence": "03",
+      "courseName": "有机化学A",
+      "teacher": "黄家兴",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200030",
+      "sequence": "05",
+      "courseName": "有机化学A",
+      "teacher": "边庆花",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "60200030",
+      "sequence": "06",
+      "courseName": "有机化学A",
+      "teacher": "林燕",
+      "campus": "东校区",
+      "examDate": "2026-07-05",
+      "examWeek": 17,
+      "examWeekday": 7,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第17周星期日第7,8节"
+    },
+    {
+      "courseCode": "23302007",
+      "sequence": "01",
+      "courseName": "分子生物学",
+      "teacher": "李继刚,蒋才富",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "23302007",
+      "sequence": "02",
+      "courseName": "分子生物学",
+      "teacher": "胡剑",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "23302007",
+      "sequence": "03",
+      "courseName": "分子生物学",
+      "teacher": "梁鹏博",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "23302007",
+      "sequence": "04",
+      "courseName": "分子生物学",
+      "teacher": "汪洋",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "01",
+      "courseName": "机械制造工程学",
+      "teacher": "陈英",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "02",
+      "courseName": "机械制造工程学",
+      "teacher": "张俊雄",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "03",
+      "courseName": "机械制造工程学",
+      "teacher": "张宾",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "04",
+      "courseName": "机械制造工程学",
+      "teacher": "张文强",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "05",
+      "courseName": "机械制造工程学",
+      "teacher": "陈英",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33307945",
+      "sequence": "06",
+      "courseName": "机械制造工程学",
+      "teacher": "陈超",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "33317023",
+      "sequence": "01",
+      "courseName": "园艺作物育种学（Ⅱ）（果树）",
+      "teacher": "张新忠,李威,李威,吴贝",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "01",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "董瑜琳",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "02",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "董瑜琳",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "03",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "董瑜琳",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "04",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "董瑜琳",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "05",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "梁青",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "06",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "梁青",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "07",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "乔佳梅",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "08",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "乔佳梅",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "09",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "夏霁",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "10",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "夏霁",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "11",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "夏霁",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "14",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "赵劲鹰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312004",
+      "sequence": "15",
+      "courseName": "大学英语视听说（上）",
+      "teacher": "赵劲鹰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312005",
+      "sequence": "01",
+      "courseName": "大学英语视听说（下）",
+      "teacher": "刘慧卿",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312005",
+      "sequence": "02",
+      "courseName": "大学英语视听说（下）",
+      "teacher": "刘慧卿",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312005",
+      "sequence": "03",
+      "courseName": "大学英语视听说（下）",
+      "teacher": "梁青",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "52312005",
+      "sequence": "04",
+      "courseName": "大学英语视听说（下）",
+      "teacher": "梁青",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期1第1,2节"
+    },
+    {
+      "courseCode": "13302010",
+      "sequence": "02",
+      "courseName": "生态学",
+      "teacher": "田长富",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "23302008",
+      "sequence": "01",
+      "courseName": "动物生理学B",
+      "teacher": "康友敏,柯玉文",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "33302002",
+      "sequence": "07",
+      "courseName": "生物信息学",
+      "teacher": "黄银花,王娜",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "01",
+      "courseName": "英语读写（中）",
+      "teacher": "勾丽颖",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "02",
+      "courseName": "英语读写（中）",
+      "teacher": "勾丽颖",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "03",
+      "courseName": "英语读写（中）",
+      "teacher": "勾丽颖",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "04",
+      "courseName": "英语读写（中）",
+      "teacher": "杭楠",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "06",
+      "courseName": "英语读写（中）",
+      "teacher": "杭楠",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "07",
+      "courseName": "英语读写（中）",
+      "teacher": "杭楠",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "08",
+      "courseName": "英语读写（中）",
+      "teacher": "徐淑兰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "09",
+      "courseName": "英语读写（中）",
+      "teacher": "徐淑兰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "10",
+      "courseName": "英语读写（中）",
+      "teacher": "朱黎黎",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312002",
+      "sequence": "11",
+      "courseName": "英语读写（中）",
+      "teacher": "朱黎黎",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "01",
+      "courseName": "英语读写（高）",
+      "teacher": "寇昕琰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "02",
+      "courseName": "英语读写（高）",
+      "teacher": "寇昕琰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "03",
+      "courseName": "英语读写（高）",
+      "teacher": "寇昕琰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "04",
+      "courseName": "英语读写（高）",
+      "teacher": "刘静红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "05",
+      "courseName": "英语读写（高）",
+      "teacher": "刘静红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "06",
+      "courseName": "英语读写（高）",
+      "teacher": "乔杰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "07",
+      "courseName": "英语读写（高）",
+      "teacher": "乔杰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "08",
+      "courseName": "英语读写（高）",
+      "teacher": "乔杰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "09",
+      "courseName": "英语读写（高）",
+      "teacher": "乔杰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "14",
+      "courseName": "英语读写（高）",
+      "teacher": "张彩华",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "15",
+      "courseName": "英语读写（高）",
+      "teacher": "张彩华",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "16",
+      "courseName": "英语读写（高）",
+      "teacher": "张彩华",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "17",
+      "courseName": "英语读写（高）",
+      "teacher": "张彩华",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "18",
+      "courseName": "英语读写（高）",
+      "teacher": "刘静红",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "19",
+      "courseName": "英语读写（高）",
+      "teacher": "刘静红",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "52312003",
+      "sequence": "20",
+      "courseName": "英语读写（高）",
+      "teacher": "乔杰",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期1第3,4节"
+    },
+    {
+      "courseCode": "23308041",
+      "sequence": "03",
+      "courseName": "信号与系统C",
+      "teacher": "王心悦",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "23317935",
+      "sequence": "01",
+      "courseName": "园艺植物生理学",
+      "teacher": "眭晓蕾,张娜,赵剑宇",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "23317935",
+      "sequence": "02",
+      "courseName": "园艺植物生理学",
+      "teacher": "马男,李兰馨,陈昶曦",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "23317935",
+      "sequence": "03",
+      "courseName": "园艺植物生理学",
+      "teacher": "刘扬,关平印,翟龙妹",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "23321911",
+      "sequence": "01",
+      "courseName": "地理信息系统原理",
+      "teacher": "刘峻明",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "33306905",
+      "sequence": "01",
+      "courseName": "分子营养学",
+      "teacher": "尹淑涛,赵冲",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312025",
+      "sequence": "01",
+      "courseName": "英美经典短篇小说赏析",
+      "teacher": "曾庆敏",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312025",
+      "sequence": "02",
+      "courseName": "英美经典短篇小说赏析",
+      "teacher": "曾庆敏",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312026",
+      "sequence": "01",
+      "courseName": "古希腊罗马神话",
+      "teacher": "许峰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312026",
+      "sequence": "02",
+      "courseName": "古希腊罗马神话",
+      "teacher": "许峰",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312026",
+      "sequence": "03",
+      "courseName": "古希腊罗马神话",
+      "teacher": "许峰",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312026",
+      "sequence": "04",
+      "courseName": "古希腊罗马神话",
+      "teacher": "许峰",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312027",
+      "sequence": "01",
+      "courseName": "中西文化导论",
+      "teacher": "燕嫱",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312027",
+      "sequence": "02",
+      "courseName": "中西文化导论",
+      "teacher": "燕嫱",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312027",
+      "sequence": "03",
+      "courseName": "中西文化导论",
+      "teacher": "燕嫱",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312027",
+      "sequence": "04",
+      "courseName": "中西文化导论",
+      "teacher": "燕嫱",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312064",
+      "sequence": "03",
+      "courseName": "商务英语阅读",
+      "teacher": "韩莉",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312064",
+      "sequence": "04",
+      "courseName": "商务英语阅读",
+      "teacher": "韩莉",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312064",
+      "sequence": "05",
+      "courseName": "商务英语阅读",
+      "teacher": "韩莉",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312064",
+      "sequence": "06",
+      "courseName": "商务英语阅读",
+      "teacher": "韩莉",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312201",
+      "sequence": "05",
+      "courseName": "综合英语",
+      "teacher": "顾小红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312201",
+      "sequence": "06",
+      "courseName": "综合英语",
+      "teacher": "顾小红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312201",
+      "sequence": "07",
+      "courseName": "综合英语",
+      "teacher": "顾小红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "52312201",
+      "sequence": "08",
+      "courseName": "综合英语",
+      "teacher": "顾小红",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期1第5,6节"
+    },
+    {
+      "courseCode": "07110720",
+      "sequence": "01",
+      "courseName": "农业机械化生产学",
+      "teacher": "何进,李洪文,王庆杰,王超",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "33308947",
+      "sequence": "01",
+      "courseName": "人工智能",
+      "teacher": "巩雯雯",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "33308947",
+      "sequence": "02",
+      "courseName": "人工智能",
+      "teacher": "马钦,刘云玲",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "52312070",
+      "sequence": "01",
+      "courseName": "英语构词法",
+      "teacher": "崔志云",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "52312070",
+      "sequence": "02",
+      "courseName": "英语构词法",
+      "teacher": "崔志云",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "52312070",
+      "sequence": "03",
+      "courseName": "英语构词法",
+      "teacher": "崔志云",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "52312070",
+      "sequence": "04",
+      "courseName": "英语构词法",
+      "teacher": "崔志云",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "60100003",
+      "sequence": "01",
+      "courseName": "生物学",
+      "teacher": "陈艳梅,白汝岚",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "60100003",
+      "sequence": "02",
+      "courseName": "生物学",
+      "teacher": "杨志蕊,白汝岚",
+      "campus": "西校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "60100003",
+      "sequence": "03",
+      "courseName": "生物学",
+      "teacher": "李连芳",
+      "campus": "东校区",
+      "examDate": "2026-07-06",
+      "examWeek": 18,
+      "examWeekday": 1,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期1第7,8节"
+    },
+    {
+      "courseCode": "13308028",
+      "sequence": "01",
+      "courseName": "离散数学I",
+      "teacher": "贾璐,文娟",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "13308028",
+      "sequence": "02",
+      "courseName": "离散数学I",
+      "teacher": "贾璐,文娟",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "13308028",
+      "sequence": "03",
+      "courseName": "离散数学I",
+      "teacher": "贾璐,文娟",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23304910",
+      "sequence": "01",
+      "courseName": "动物营养学",
+      "teacher": "马秋刚,赵丽红,黄世猛",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23304910",
+      "sequence": "02",
+      "courseName": "动物营养学",
+      "teacher": "谯仕彦,曾祥芳,于海涛",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23304910",
+      "sequence": "03",
+      "courseName": "动物营养学",
+      "teacher": "马秋刚,赵丽红,黄世猛",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23305030",
+      "sequence": "01",
+      "courseName": "兽医微生物学及实验",
+      "teacher": "盖新娜,王笑言,周磊,高鹏",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23305030",
+      "sequence": "02",
+      "courseName": "兽医微生物学及实验",
+      "teacher": "盖新娜,王笑言,周磊,高鹏",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期2第1,2节"
+    },
+    {
+      "courseCode": "23308966",
+      "sequence": "01",
+      "courseName": "信号与系统",
+      "teacher": "郑颖颖",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23308966",
+      "sequence": "02",
+      "courseName": "信号与系统",
+      "teacher": "王心悦,孙红",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23308966",
+      "sequence": "03",
+      "courseName": "信号与系统",
+      "teacher": "赵龙莲",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23308966",
+      "sequence": "04",
+      "courseName": "信号与系统",
+      "teacher": "冯磊,杨卫中",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23308966",
+      "sequence": "06",
+      "courseName": "信号与系统",
+      "teacher": "仇瑞承",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23310008",
+      "sequence": "01",
+      "courseName": "弹性力学",
+      "teacher": "丛超男",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23312035",
+      "sequence": "01",
+      "courseName": "舆论学",
+      "teacher": "王朋进",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "23321953",
+      "sequence": "01",
+      "courseName": "遥感原理",
+      "teacher": "张超,纪文君,李雪草",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "25301004",
+      "sequence": "01",
+      "courseName": "作物科学实验技术（上）",
+      "teacher": "黄收兵",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "01",
+      "courseName": "植物田间技术(上)",
+      "teacher": "孟庆锋",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "02",
+      "courseName": "植物田间技术(上)",
+      "teacher": "张明才",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "03",
+      "courseName": "植物田间技术(上)",
+      "teacher": "张英华",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "04",
+      "courseName": "植物田间技术(上)",
+      "teacher": "易飞",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "07",
+      "courseName": "植物田间技术(上)",
+      "teacher": "温媛",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "08",
+      "courseName": "植物田间技术(上)",
+      "teacher": "张钰石",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "09",
+      "courseName": "植物田间技术(上)",
+      "teacher": "孙振才",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "10",
+      "courseName": "植物田间技术(上)",
+      "teacher": "张明才",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "11",
+      "courseName": "植物田间技术(上)",
+      "teacher": "王欣",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "12",
+      "courseName": "植物田间技术(上)",
+      "teacher": "周于毅",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "13",
+      "courseName": "植物田间技术(上)",
+      "teacher": "李芳军",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "14",
+      "courseName": "植物田间技术(上)",
+      "teacher": "谭伟明",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "26301001",
+      "sequence": "15",
+      "courseName": "植物田间技术(上)",
+      "teacher": "张明才",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "33303025",
+      "sequence": "01",
+      "courseName": "生态工程",
+      "teacher": "许艇,李洁明,李季,于瑞鹏,郭岩彬,王炳,魏雨泉,乔玮,乔玉辉",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "33303934",
+      "sequence": "01",
+      "courseName": "水污染控制工程",
+      "teacher": "宋瑞平",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "43305031",
+      "sequence": "01",
+      "courseName": "人兽共患病学",
+      "teacher": "蒲娟,苏敬良,傅勇,CHANG CAI",
+      "campus": "西校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60100012",
+      "sequence": "01",
+      "courseName": "社会科学研究方法",
+      "teacher": "韩青",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60100012",
+      "sequence": "02",
+      "courseName": "社会科学研究方法",
+      "teacher": "祁应军",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60100012",
+      "sequence": "03",
+      "courseName": "社会科学研究方法",
+      "teacher": "曲晓睿",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60100012",
+      "sequence": "04",
+      "courseName": "社会科学研究方法",
+      "teacher": "周晓时",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60100012",
+      "sequence": "05",
+      "courseName": "社会科学研究方法",
+      "teacher": "赵霞",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期2第3,4节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "01",
+      "courseName": "大学物理C（下）",
+      "teacher": "周梅",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "02",
+      "courseName": "大学物理C（下）",
+      "teacher": "全玉杰",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "03",
+      "courseName": "大学物理C（下）",
+      "teacher": "韩萍",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "04",
+      "courseName": "大学物理C（下）",
+      "teacher": "葛四平",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "05",
+      "courseName": "大学物理C（下）",
+      "teacher": "李春燕",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "06",
+      "courseName": "大学物理C（下）",
+      "teacher": "周勇",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "08",
+      "courseName": "大学物理C（下）",
+      "teacher": "吕洪凤",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "09",
+      "courseName": "大学物理C（下）",
+      "teacher": "何坤娜",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "10",
+      "courseName": "大学物理C（下）",
+      "teacher": "吉轩廷",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200035",
+      "sequence": "11",
+      "courseName": "大学物理C（下）",
+      "teacher": "桑红毅",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        5,
+        6
+      ],
+      "examTimeRange": "14:00-15:40",
+      "examText": "第18周星期2第5,6节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "01",
+      "courseName": "大学物理B（上）",
+      "teacher": "王援东",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "02",
+      "courseName": "大学物理B（上）",
+      "teacher": "刘玉颖",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "03",
+      "courseName": "大学物理B（上）",
+      "teacher": "王援东",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "05",
+      "courseName": "大学物理B（上）",
+      "teacher": "宋敏",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "06",
+      "courseName": "大学物理B（上）",
+      "teacher": "刘玉颖",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "60200010",
+      "sequence": "07",
+      "courseName": "大学物理B（上）",
+      "teacher": "徐艳月",
+      "campus": "东校区",
+      "examDate": "2026-07-07",
+      "examWeek": 18,
+      "examWeekday": 2,
+      "examPeriods": [
+        7,
+        8
+      ],
+      "examTimeRange": "16:10-17:50",
+      "examText": "第18周星期2第7,8节"
+    },
+    {
+      "courseCode": "23304906",
+      "sequence": "01",
+      "courseName": "动物繁殖学",
+      "teacher": "田见晖,王书敏",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "23304906",
+      "sequence": "02",
+      "courseName": "动物繁殖学",
+      "teacher": "安磊,席广银",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "23304906",
+      "sequence": "03",
+      "courseName": "动物繁殖学",
+      "teacher": "曾申明,傅祥伟",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "23304906",
+      "sequence": "04",
+      "courseName": "动物繁殖学",
+      "teacher": "刘国世,张鲁,王冰源",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "23304906",
+      "sequence": "05",
+      "courseName": "动物繁殖学",
+      "teacher": "王书敏,安磊,席广银,张鲁",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25301003",
+      "sequence": "01",
+      "courseName": "植物生物技术实验",
+      "teacher": "翟红",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25301003",
+      "sequence": "02",
+      "courseName": "植物生物技术实验",
+      "teacher": "翟红,赵宁",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25301003",
+      "sequence": "03",
+      "courseName": "植物生物技术实验",
+      "teacher": "何绍贞",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25301003",
+      "sequence": "04",
+      "courseName": "植物生物技术实验",
+      "teacher": "高少培",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25317922",
+      "sequence": "01",
+      "courseName": "植物生物技术实验",
+      "teacher": "王忆",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25317922",
+      "sequence": "02",
+      "courseName": "植物生物技术实验",
+      "teacher": "张娜",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25317922",
+      "sequence": "03",
+      "courseName": "植物生物技术实验",
+      "teacher": "郭仰东",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25319001",
+      "sequence": "01",
+      "courseName": "植物生物技术实验",
+      "teacher": "周立刚",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25319001",
+      "sequence": "02",
+      "courseName": "植物生物技术实验",
+      "teacher": "汪激扬,赵梅",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25319001",
+      "sequence": "03",
+      "courseName": "植物生物技术实验",
+      "teacher": "王晓丹",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "25319001",
+      "sequence": "04",
+      "courseName": "植物生物技术实验",
+      "teacher": "赖道万",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "34310014",
+      "sequence": "01",
+      "courseName": "农药生物测定与毒理学",
+      "teacher": "蒋家珍,邱立红,郑明奇",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "02",
+      "courseName": "政治学",
+      "teacher": "姚清晨",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "06",
+      "courseName": "政治学",
+      "teacher": "李浩",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "07",
+      "courseName": "政治学",
+      "teacher": "曲甜",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "10",
+      "courseName": "政治学",
+      "teacher": "郦莉",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "11",
+      "courseName": "政治学",
+      "teacher": "方鹿敏",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "14",
+      "courseName": "政治学",
+      "teacher": "金炜玲",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "15",
+      "courseName": "政治学",
+      "teacher": "巴枫",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100015",
+      "sequence": "17",
+      "courseName": "政治学",
+      "teacher": "黄振乾",
+      "campus": "东校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60200004",
+      "sequence": "02",
+      "courseName": "工程项目管理",
+      "teacher": "牛俊,王天一,赵枭,吴敏",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        1,
+        2
+      ],
+      "examTimeRange": "08:00-09:40",
+      "examText": "第18周星期3第1,2节"
+    },
+    {
+      "courseCode": "60100001",
+      "sequence": "01",
+      "courseName": "生物化学",
+      "teacher": "关国华",
+      "campus": "西校区",
+      "examDate": "2026-07-08",
+      "examWeek": 18,
+      "examWeekday": 3,
+      "examPeriods": [
+        3,
+        4
+      ],
+      "examTimeRange": "10:10-11:50",
+      "examText": "第18周星期3第3,4节"
+    }
+  ]
+}
